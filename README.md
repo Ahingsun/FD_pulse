@@ -17,7 +17,7 @@ of Kyung Hee University Hospital at Gangdong.
 | `code/28_xgb_stage10.py` | XGBoost with random search and iterative zero-gain pruning, for feature sets P (380), PX (362), B (325) and O (21). | Results, Table 3, Table 4, Supplementary Table S11 |
 | `code/30_stage10_summary.py` | Validation metrics, patient bootstrap 95% CIs, exact binomial test against the majority-class baseline, class-wise sensitivity and specificity, seed summaries. | Tables 3 and 4 |
 | `code/32_stage10_figure.py` | Figure 2. | Figure 2 |
-| `code/31_m5_subgroup.py` | Refit of the nine Model 5 predictors, accuracy by psychological subgroup, calibration. | Results, Supplementary Table S12 |
+| `code/31_m5_subgroup.py` | Refit of the nine Model 5 predictors, accuracy by psychological subgroup, calibration. | Results |
 | `code/36_xgb_stage13.py` | XGBoost after removing only the six STPI-FD sub-scores and the STPI-FD pattern (set PS, 373 features). | Response to Reviewer 2, Comment 2 |
 | `code/37_stage13_summary.py` | Summary of the PS models next to sets P and PX. | Response to Reviewer 2, Comment 2 |
 
